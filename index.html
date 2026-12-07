@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080812">
+  <meta name="description" content="GAMEVERSE — your portal to play, compete, and level up.">
+  <title>GAMEVERSE — Play beyond reality</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="home" aria-label="GAMEVERSE home">
+        <span class="brand-mark"><span></span><span></span><span></span><span></span></span>
+        <span class="brand-name">GAME<span>VERSE</span></span>
+      </a>
+      <div class="side-label">MENU</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-page="home"><span class="nav-icon">⌂</span>Home</button>
+        <button class="nav-link" data-page="games"><span class="nav-icon">▦</span>Games <span class="nav-count">06</span></button>
+        <button class="nav-link" data-page="leaderboard"><span class="nav-icon">♜</span>Leaderboard</button>
+        <button class="nav-link" data-page="profile"><span class="nav-icon">◉</span>My profile</button>
+        <button class="nav-link" data-page="settings"><span class="nav-icon">⚙</span>Settings</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="side-label">YOUR STATS</div>
+        <div class="side-stat"><span class="side-stat-icon purple">✦</span><span><b id="sidebar-points">0</b><small>Total points</small></span></div>
+        <div class="side-stat"><span class="side-stat-icon cyan">◷</span><span><b id="sidebar-played">0</b><small>Games played</small></span></div>
+        <div class="sidebar-promo">
+          <div class="promo-orbit">✧</div>
+          <b>Ready to play?</b>
+          <span>Your next high score is one game away.</span>
+          <button class="text-button" data-page="games">Explore games <span>↗</span></button>
+        </div>
+        <div class="sidebar-foot"><span class="online-dot"></span> All systems online</div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation">☰</button>
+        <div class="breadcrumb"><span>GAMEVERSE</span><i>/</i><b id="page-title">Home</b></div>
+        <div class="top-actions">
+          <button class="icon-button sound-toggle" id="quick-sound" aria-label="Toggle sound" title="Toggle sound">♫</button>
+          <button class="profile-chip" data-page="profile"><span class="mini-avatar" id="header-avatar">👾</span><span id="header-name">Player One</span><span class="chevron">⌄</span></button>
+        </div>
+      </header>
+      <div id="view" class="view" aria-live="polite"></div>
+      <footer class="footer"><span>© 2025 GAMEVERSE</span><span>MADE FOR THE LOVE OF PLAY <b>✦</b></span></footer>
+    </main>
+  </div>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
